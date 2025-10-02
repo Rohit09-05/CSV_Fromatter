@@ -1,0 +1,111 @@
+.status-container {
+  max-width: 540px;
+  margin: 50px auto;
+  padding: 30px 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #222222;
+}
+
+.status-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #004080;
+  letter-spacing: 1px;
+}
+
+.status-container input[type="text"] {
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto 18px auto;
+  display: block;
+  border: 1.5px solid #c0c0c0;
+  border-radius: 10px;
+  padding: 15px 18px;
+  font-size: 1rem;
+  outline-offset: 2px;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.status-container input[type="text"]:focus {
+  border-color: #0066cc;
+  box-shadow: 0 0 5px #66afe9;
+}
+
+.status-container button {
+  width: 100%;
+  margin-top: 25px;
+  background: #007bff;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  padding: 15px 0;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(0, 123, 255, 0.4);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.status-container button:hover {
+  background: #0056b3;
+  box-shadow: 0 8px 16px rgba(0, 86, 179, 0.6);
+}
+
+.status-container button:disabled {
+  background: #a8c4f8;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.status-result {
+  margin-top: 35px;
+}
+
+.status-result .product {
+  margin-bottom: 25px;
+  padding: 20px;
+  border-radius: 14px;
+  background-color: #f0f8ff;
+  border: 1px solid #b6d4fe;
+  box-shadow: inset 0 0 10px rgba(102, 175, 233, 0.2);
+}
+
+.status-result .product strong {
+  display: block;
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+  color: #004080;
+}
+
+.status-result p {
+  margin: 10px 0 6px 0;
+  font-weight: 600;
+  color: #003366;
+}
+
+.status-result ul {
+  list-style-type: disc;
+  margin-left: 26px;
+}
+
+.status-result a {
+  color: #0056b3;
+  text-decoration: none;
+}
+
+.status-result a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  margin-top: 12px;
+  color: #dc3545;
+  font-weight: 600;
+  text-align: center;
+}
